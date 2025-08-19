@@ -14,7 +14,8 @@ In this example, the Document Store variable, `LookupTable` is a Document Array 
     "clientId": "String",
     "srcdId": "String",
     "dstId": "String",
-    "folderName": "String"
+    "folderName": "String",
+    "type": "String"
 }
 ```
 
